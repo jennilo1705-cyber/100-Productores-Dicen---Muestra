@@ -84,7 +84,7 @@ const roundsData = [
             { text: "Pasos lentos en el pasillo o techo", points: 24 },
             { text: "Un grito repentino", points: 16 },
             { text: "Risas o susurros de niños", points: 12 },
-            { text: "El viento aullando o tormenta de noche", points: 8 },
+            { text: "Respiración agitada muy cerca", points: 8 },
             { text: "Reloj antiguo haciendo tic-tac", points: 5 }
         ]
     },
@@ -126,7 +126,7 @@ const roundsData = [
             { text: "Buena compañía (pareja, amigos o familia)", points: 9 },
             { text: "Almohadones / Buen sillón", points: 6 },
             { text: "Silenciar o alejar el celular", points: 5 },
-            { text: "Helado o algo dulce de postre", points: 3 }
+            { text: "Helado o snacks", points: 3 }
         ]
     }
 ];
