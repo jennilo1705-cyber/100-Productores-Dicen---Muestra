@@ -538,6 +538,14 @@ body {
         align-items: flex-start;
         padding-top: 10px;
     }
+    .group-name {
+    font-size: 0.7rem;
+}
+
+.btn-add-points {
+    font-size: 0.65rem;
+    padding: 4px;
+}
 
     .main-layout {
         padding: 10px;
